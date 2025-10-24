@@ -1,0 +1,34 @@
+.cont{
+    height: 100vh;
+    display: grid;
+    grid-template-areas: 
+    "header header header header"
+    "main main . sidebar"
+    "footer footer footer footer"
+    
+    ;
+    
+    
+}
+.cont > div{
+    display: flex;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+}
+.header{
+    grid-area: header;
+    background-color: blue;
+}
+.main{
+    grid-area: main;
+    background-color: blueviolet;
+} 
+.sidebar{
+    grid-area: sidebar;
+    background-color: brown;
+}
+.footer{
+    grid-area: footer;
+    background-color: aquamarine;
+}
